@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Vamsee Chowdary Katra – Clinical Data Analyst | Health IT | SQL | Python" />
+  <title>Vamsee Chowdary Katra | Profile</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1a2e;
+      --text:#e9eef8;
+      --muted:#b8c2d8;
+      --soft:#96a3bd;
+      --border:rgba(255,255,255,.10);
+      --accent:#7dd3fc; /* subtle sky */
+      --accent2:#a78bfa; /* subtle violet */
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 980px;
+    }
+
+    /* Light mode (optional) */
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#f6f8fc;
+        --card:#ffffff;
+        --text:#0f172a;
+        --muted:#334155;
+        --soft:#475569;
+        --border:rgba(15,23,42,.10);
+        --shadow: 0 10px 24px rgba(2,6,23,.10);
+      }
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 12% 0%, rgba(125,211,252,.18), transparent 55%),
+        radial-gradient(900px 600px at 92% 10%, rgba(167,139,250,.14), transparent 55%),
+        var(--bg);
+      line-height:1.55;
+    }
+
+    a{color:inherit; text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .wrap{
+      max-width:var(--max);
+      margin:40px auto;
+      padding:0 18px;
+    }
+
+    header{
+      display:flex;
+      flex-wrap:wrap;
+      gap:18px;
+      align-items:flex-start;
+      justify-content:space-between;
+      margin-bottom:18px;
+    }
+
+    .hero{
+      flex: 1 1 520px;
+      background: var(--card);
+      position: relative;
+      overflow: hidden;
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:22px 22px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background: linear-gradient(180deg, rgba(125,211,252,.12), rgba(167,139,250,.10), transparent 55%);
+      pointer-events:none;
+      z-index:0;
+    }
+    .hero > *{position:relative; z-index:1;}
+
+    /* removed old hero background */
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:22px 22px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .name{
+      font-size:28px;
+      letter-spacing:.3px;
+      margin:0 0 4px;
+    }
+
+    .headline{
+      margin:0;
+      color:var(--muted);
+      font-weight:600;
+    }
+
+    .meta{
+      margin-top:12px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px 14px;
+      color:var(--soft);
+      font-size:14px;
+    }
+
+    .pill{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      padding:6px 10px;
+      border-radius:999px;
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      white-space:nowrap;
+    }
+
+    .pill svg{opacity:.85}
+
+    .cta{
+      flex: 0 0 260px;
+      min-width: 260px;
+      display:grid;
+      gap:10px;
+    }
+
+    .btn{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius:14px;
+      padding:12px 14px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      box-shadow: var(--shadow);
+      transition: transform .12s ease, background .12s ease;
+    }
+
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.07)}
+
+    main{display:grid; gap:16px; margin-top:16px}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:16px;
+    }
+
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      .cta{flex:1 1 260px}
+    }
+
+    section{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: var(--shadow);
+    }
+
+    h2{
+      margin:0 0 10px;
+      font-size:16px;
+      letter-spacing:.4px;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+
+    .subhead{color:var(--soft); font-weight:600; font-size:14px; margin:0}
+
+    .item{padding:12px 0; border-top:1px solid var(--border)}
+    .item:first-of-type{border-top:none; padding-top:0}
+
+    .row{
+      display:flex;
+      gap:10px;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      align-items:baseline;
+    }
+
+    .role{font-weight:700}
+    .org{color:var(--muted); font-weight:650}
+    .when{color:var(--soft); font-size:14px}
+
+    ul{margin:8px 0 0; padding-left:18px; color:var(--muted)}
+    li{margin:6px 0}
+
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:8px;
+    }
+
+    .chip{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      padding:7px 10px;
+      border-radius:999px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+    }
+
+    @media (max-width: 640px){
+      .two-col{grid-template-columns:1fr}
+    }
+
+    .note{color:var(--soft); font-size:13px; margin:10px 0 0}
+
+    footer{
+      margin:18px 0 0;
+      color:var(--soft);
+      font-size:13px;
+      text-align:center;
+      opacity:.95;
+    }
+
+    /* Print-friendly */
+    @media print{
+      body{background:#fff}
+      .wrap{margin:0; max-width:none}
+      header, section{box-shadow:none}
+      .cta{display:none}
+      a{text-decoration:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="hero">
+        <h1 class="name">Vamsee Chowdary Katra</h1>
+        <p class="headline">Clinical Data Analyst • Health Information Technology • SQL • Python</p>
+
+        <div class="meta" aria-label="Contact details">
+          <span class="pill" title="Location">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 22s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11Z" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M12 14a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+            Maryland, USA
+          </span>
+          <a class="pill" href="mailto:uw66533@umbc.edu" title="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+            uw66533@umbc.edu
+          </a>
+          <a class="pill" href="tel:+14436221260" title="Mobile">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M7 3h10v18H7V3Z" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M10 19h4" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+            +1 (443) 622-1260
+          </a>
+          <a class="pill" href="#" title="LinkedIn (update the link)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M6 9v12H3V9h3Z" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M4.5 7.2A2.2 2.2 0 1 0 4.5 3a2.2 2.2 0 0 0 0 4.4Z" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M21 21v-7.3c0-3.8-2-5.6-4.7-5.6-2.1 0-3.1 1.2-3.6 2V9H9.8s.1 1.3 0 12H13v-6.7c0-.4 0-.9.2-1.2.4-.9 1.2-1.8 2.6-1.8 1.8 0 2.6 1.4 2.6 3.5V21H21Z" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="cta" aria-label="Quick links">
+        <a class="btn" href="#experience">
+          <span>Experience</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="btn" href="#projects">
+          <span>Projects</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <div class="grid">
+        <section id="education" aria-label="Education">
+          <h2>Education</h2>
+
+          <div class="item">
+            <div class="row">
+              <div>
+                <div class="role">Master of Professional Studies (MPS) in Health Information Technology</div>
+                <div class="org">University of Maryland, Baltimore County</div>
+              </div>
+              <div class="when">May 2024 • GPA 3.87/4</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="row">
+              <div>
+                <div class="role">Bachelor of Science (Botany, Zoology, Chemistry)</div>
+                <div class="org">Jagarlamudi Kuppuswamy Choudary College, Guntur</div>
+              </div>
+              <div class="when">Aug 2021 • GPA 6.9/10</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" aria-label="Technical skills">
+          <h2>Technical Skills</h2>
+          <p class="subhead">Tools & platforms</p>
+          <div class="skills">
+            <span class="chip">SQL</span>
+            <span class="chip">Python</span>
+            <span class="chip">EHR: Dentrix</span>
+            <span class="chip">EHR: Open Dental</span>
+            <span class="chip">Microsoft Fabric</span>
+            <span class="chip">Fabric Lakehouse/Warehouse</span>
+            <span class="chip">Data Validation</span>
+            <span class="chip">Reporting</span>
+            <span class="chip">HIPAA Awareness</span>
+          </div>
+
+          <p class="subhead" style="margin-top:14px;">Strengths</p>
+          <div class="skills">
+            <span class="chip">Stakeholder Management</span>
+            <span class="chip">Attention to Detail</span>
+            <span class="chip">Critical Thinking</span>
+            <span class="chip">Time Management</span>
+            <span class="chip">Teamwork</span>
+            <span class="chip">Negotiation</span>
+          </div>
+
+          <p class="note">C# (OOP fundamentals) — completed Microsoft C# Fundamentals course via freeCodeCamp.</p>
+        </section>
+      </div>
+
+      <section id="experience" aria-label="Professional experience">
+        <h2>Professional Experience</h2>
+
+        <div class="item">
+          <div class="row">
+            <div>
+              <div class="role">Clinical Data Analyst</div>
+              <div class="org">Today’s Dental Associates — Pikesville, MD</div>
+            </div>
+            <div class="when">Sep 2023 – Present</div>
+          </div>
+          <ul>
+            <li>Managed and validated patient and treatment data in Dentrix and Open Dental to support clinical reporting, audits, and data accuracy.</li>
+            <li>Built customized reports for clinical decision-making, performance evaluation, and insurance billing workflows.</li>
+            <li>Streamlined patient check-in by mapping digital intake forms to Dentrix fields, reducing manual entry and front-desk workload.</li>
+            <li>Used SQL to query and verify patient histories and documentation while supporting privacy and data integrity practices.</li>
+            <li>Automated aging report generation to identify overdue/denied insurance claims and improve revenue cycle follow-ups.</li>
+            <li>Migrated paper charts to electronic records and standardized medical histories, treatment notes, and referrals.</li>
+            <li>Supported the shift from paper-based to electronic referrals, improving turnaround time and contributing to ~15% patient revenue flow increase.</li>
+            <li>Collaborated with providers, specialists, admin staff, and technical teams to improve workflows and reduce errors.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <div>
+              <div class="role">Software Engineer Intern</div>
+              <div class="org">Raas Infotek — Remote</div>
+            </div>
+            <div class="when">Sep 2024 – Feb 2025</div>
+          </div>
+          <ul>
+            <li>Assisted with building and testing data ingestion pipelines in Microsoft Fabric to automate loading from SQL databases and flat files into a centralized analytics layer.</li>
+            <li>Performed transformations and validations (type standardization, filtering invalid records, row-count verification) to improve data quality.</li>
+            <li>Loaded curated datasets into Fabric Lakehouse/Warehouse for downstream SQL querying and reporting.</li>
+            <li>Supported timely refreshes and validated outputs against source systems; monitored pipelines and helped troubleshoot failures.</li>
+            <li>Documented sources, pipeline logic, and refresh schedules to improve maintainability and team knowledge sharing.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <div>
+              <div class="role">Project Leader</div>
+              <div class="org">Jagarlamudi Kuppuswamy Choudary College — Guntur</div>
+            </div>
+            <div class="when">Dec 2020 – May 2021</div>
+          </div>
+          <ul>
+            <li>Led a final semester project on biological and biochemical study of cultured aquatic organisms; guided teammates to completion.</li>
+            <li>Collected and recorded internal/external measurements of aquatic species with a focus on accuracy and consistency.</li>
+            <li>Managed data entry and maintained data integrity for department records and approvals.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" aria-label="Academic projects">
+        <h2>Academic Projects</h2>
+
+        <div class="two-col">
+          <div class="item">
+            <div class="role">AI & ML in Healthcare: Transforming the Practice of Medicine</div>
+            <p class="subhead">Overview</p>
+            <ul>
+              <li>Reviewed how AI/ML improves diagnostic accuracy, predicts outcomes, and supports personalized treatment plans.</li>
+              <li>Covered key applications: diagnostics, predictive analytics, personalized medicine, and operational efficiency.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="role">Introduction to Database and Data Analytics</div>
+            <p class="subhead">Course project</p>
+            <ul>
+              <li>Designed a normalized course registration database (students, courses, enrollments) to ensure integrity and consistency.</li>
+              <li>Wrote advanced SQL queries to analyze enrollment patterns and performance metrics for data-driven insights.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="role">Implementation Strategy: mHealth for Early Signs of Pulmonary Diseases</div>
+            <p class="subhead">Strategy report</p>
+            <ul>
+              <li>Created an implementation plan for using mobile health tools to improve early detection, monitoring, and management.</li>
+              <li>Identified gaps in current workflows and proposed technology-enabled improvements to patient outcomes.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="role">Adverse Events in Healthcare</div>
+            <p class="subhead">Data analysis</p>
+            <ul>
+              <li>Used Python (Pandas, NumPy) to analyze adverse event data, support incident identification, and improve reporting clarity.</li>
+              <li>Emphasized documentation quality, trend analysis, and communication for patient safety improvements.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="certifications" aria-label="Certifications">
+        <h2>Certifications</h2>
+        <div class="item">
+          <ul>
+            <li>Python training program — DataFlair Web Services (DataFlair)</li>
+            <li>Foundational C# with Microsoft — freeCodeCamp (add your certificate link below)</li>
+          </ul>
+          <p class="note">Certificate link: <a href="https://freecodecamp.org/certification/VamseeChowdaryKatra/foundational-c-sharp-with-microsoft" target="_blank" rel="noreferrer">freeCodeCamp – Foundational C# with Microsoft</a></p>
+        </div>
+      </section>
+
+      <footer>
+        © <span id="year"></span> Vamsee Chowdary Katra • Built as a simple, professional resume page
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Optional: replace LinkedIn placeholder (#) if you paste your URL
+    // Example: document.querySelector('[title="LinkedIn (update the link)"]').href = 'https://www.linkedin.com/in/your-handle/';
+  </script>
+</body>
+</html>
